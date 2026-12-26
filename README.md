@@ -38,7 +38,7 @@ I'm a Computer Science undergraduate passionate about building practical softwar
 - Backend APIs, database integration and authentication.
 - GitHub: [FinStream](https://github.com/NeelamVarun/finstream-fullstack)
 
-**3. Gradify – Placement Preparation Platform**
+**2. Gradify – Placement Preparation Platform**
 - A platform concept designed to help students track placement readiness.
 - Focused on DSA, CS fundamentals, aptitude and interview preparation.
 ---
