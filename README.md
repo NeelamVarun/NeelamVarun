@@ -43,14 +43,16 @@ I'm a Computer Science undergraduate passionate about building practical softwar
 
 ### 🚀 Featured Projects
 
-**1. FinStream – Full-Stack Banking Application**
-- Banking application built using Spring Boot and React.
-- Backend APIs, database integration and authentication.
-- GitHub: [FinStream](https://github.com/NeelamVarun/finstream-fullstack)
+### 1. FinStream – Banking Application
+- Full-stack banking application.
+- Spring Boot, React, PostgreSQL, Flyway, JWT.
+- Features include account management and card operations.
+- [View Project](https://github.com/NeelamVarun/finstream-fullstack)
 
-**2. Gradify – Placement Preparation Platform**
-- A platform concept designed to help students track placement readiness.
-- Focused on DSA, CS fundamentals, aptitude and interview preparation.
+### 2. Gradify – Placement Preparation Platform
+- Platform to help students track placement readiness.
+- React and Spring Boot.
+- Includes DSA, CS fundamentals, aptitude and interview preparation.
 ---
 
 ### 📚 Data Structures & Algorithms
@@ -67,6 +69,19 @@ Practising problem-solving using Java.
 - Heaps
 
 My solutions: [LeetCode Solutions](https://github.com/NeelamVarun/leetcode-solutions)
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=NeelamVarun&show_icons=true&theme=tokyonight" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NeelamVarun&layout=compact&theme=tokyonight" height="165"/>
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=NeelamVarun&theme=tokyonight"/>
+</p>
 
 ---
 
