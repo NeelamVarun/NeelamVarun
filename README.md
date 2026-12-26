@@ -12,22 +12,32 @@ I'm a Computer Science undergraduate passionate about building practical softwar
 
 ---
 
-### 🛠️ Technical Skills
+## 🛠️ Technical Skills
 
-**Languages**
-- Java, Python, SQL, JavaScript
+### Programming Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,js" />
+</p>
 
-**Backend Development**
-- Java, Spring Boot, Spring MVC, Spring Data JPA, REST APIs, Spring Security, JWT
+### Backend Development
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=spring,maven" />
+</p>
 
-**Frontend Development**
-- React.js, HTML, CSS, JavaScript
+### Frontend Development
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,html,css" />
+</p>
 
-**Databases**
-- MySQL, PostgreSQL
+### Databases
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres" />
+</p>
 
-**Tools & Technologies**
-- Git, GitHub, Docker, AWS, Azure, Maven, Postman
+### Tools & Cloud
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,azure,postman,vscode" />
+</p>
 
 ---
 
